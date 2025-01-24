@@ -2,10 +2,10 @@
 * Custom Hardware: Not an overwhelming priority.
 * Controller Compatibility: Stakeholders don’t care about compatibility with different microcontrollers.
 * Output Devices: Four desired outputs:
- * Computer
-* * Tablet
-* * Hands with coaxial connections
-* * Bypasses (transradial and able bodied)
+  * Computer
+    * Tablet
+    * Hands with coaxial connections
+    * Bypasses (transradial and able bodied)
 
 **Minimal Viable Product (MVP)**
 * Hardware:
